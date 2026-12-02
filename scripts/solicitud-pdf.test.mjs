@@ -40,7 +40,9 @@ async function download(values) {
   let saved;
   const context = vm.createContext({
     document: { querySelector: (s) => nodes[s], createElement: () => ({ click() {} }) },
-    location: { protocol: "https:" }, TextEncoder, setTimeout: (fn, ms) => setTimeout(fn, ms).unref(), // pdf-lib lo usa; el del enlace de descarga no debe retener node
+    location: { protocol: "https:" }, TextEncoder, // pdf-lib cede el turno con temporizadores cortos que deben retener node hasta resolverse;
+    // solo el de revocar el enlace de descarga (60 s) se desreferencia para no bloquear el final.
+    setTimeout: (fn, ms) => { const timer = setTimeout(fn, ms); if (ms >= 1000) timer.unref(); return timer; },
     Uint8Array, ArrayBuffer, // mismo reino que Buffer y TextEncoder, para los instanceof de pdf-lib
     fetch: async () => ({ ok: true, arrayBuffer: async () => read("documentos/solicitud-base-local.pdf") }),
     Blob: class { constructor([bytes]) { saved = bytes; } },
