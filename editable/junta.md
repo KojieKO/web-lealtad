@@ -9,12 +9,17 @@ Este es el único archivo que hay que modificar para añadir, quitar o cambiar m
 
 | Cargo | Nombre |
 | --- | --- |
-| Hermano Mayor | Alberto Portillo Roa |
-| Teniente de Hermano Mayor | Jaime Heras Cortijo |
-| Secretario | Alejandro Vaquero Marcos |
-| Tesorero 1º | Juan Pedro Toledano Rivera |
-| Tesorero 2º | Javier Saavedra Nacarino |
-| Mayordomo | Jose Pedro Manzano Hernández |
-| Vocal | Carlos Javier García Jiménez |
-| Vocal | Francisco Mogena Pilo |
-| Vocal | Javier Martínez Caldera |
+| Hermano Mayor | Jaime Heras Cortijo |
+| Teniente de Hermano Mayor 1º | José Pedro Manzano Hernández |
+| Teniente de Hermano Mayor 2º | Alejandro Vaquero Marcos |
+| Secretario | Carlos Javier García Jiménez |
+| Tesorero | Javier Saavedra Nacarino |
+| Mayordomo | Alberto Fernández Benaín |
+| Prioste 1º | Alberto Portillo Roa |
+| Prioste 2º | Francisco Mogena Pilo |
+| Vocal de Cultos | Víctor Barrantes Pulido |
+| Vocal de Juventud | Paula Cortijo Pizarro |
+| Vocal | Juan Pedro Toledano Rivera |
+| Vocal | Francisco José del Moral Chaves |
+| Vocal | Víctor Rodríguez Donoso |
+| Vocal | Julio Lozano González |
